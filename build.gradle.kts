@@ -1,15 +1,20 @@
 plugins {
-    id("java")
+    application
 }
 
 group = "org.example"
 version = "1.0-SNAPSHOT"
+
+application {
+    mainClass.set("org.example.MetricsCli")
+}
 
 repositories {
     mavenCentral()
 }
 
 dependencies {
+    implementation("com.google.code.gson:gson:2.13.2")
     implementation("org.ow2.asm:asm:9.5")
     implementation("org.ow2.asm:asm-tree:9.5")
     implementation("org.ow2.asm:asm-analysis:9.5")
